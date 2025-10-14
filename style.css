@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Cairo', sans-serif;
+    background-color: #faf6f1;
+    color: #555;
+}
+header {
+    position: sticky;
+    top: 0;
+    background-color: #fff;
+    padding: 15px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    z-index: 1000;
+}
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+}
+header h1 {
+    font-family: 'Playfair Display', serif;
+    color: #1c1c1c;
+}
+header nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: 700;
+    color: #1c1c1c;
+}
+header nav a:hover {
+    color: #c59d5f;
+}
+.hero {
+    background: url("images/perfume-bg.jpg") center/cover no-repeat;
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    position: relative;
+}
+.hero::after {
+    content: "";
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0,0,0,0.4);
+}
+.hero-text {
+    position: relative;
+    z-index: 1;
+}
+.hero h2 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+.btn {
+    background-color: #c59d5f;
+    color: white;
+    padding: 10px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+.btn:hover {
+    background-color: #a67c2e;
+}
+section {
+    padding: 80px 20px;
+    text-align: center;
+}
+section h2 {
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 30px;
+    color: #1c1c1c;
+}
+.product-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+.product {
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    width: 300px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+    position: relative;
+}
+.product:hover {
+    transform: translateY(-10px);
+}
+.product img {
+    width: 100%;
+    display: block;
+}
+.product-info {
+    padding: 20px;
+}
+.product-info h3 {
+    margin-bottom: 10px;
+}
+.product-info p {
+    margin-bottom: 15px;
+}
+.social a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #1c1c1c;
+    font-weight: 700;
+}
+.social a:hover {
+    color: #c59d5f;
+}
+footer {
+    background-color: #1c1c1c;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
